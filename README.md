@@ -9,3 +9,4 @@ It will provide valuable references for researchers in related fields. Once our 
 
 We are pleased to announce that our paper, "An In-Depth Examination of SLAM Methods: Challenges, Advancements, and Applications in Complex Scenes for Autonomous Driving", has been accepted by ​**IEEE Transactions on Intelligent Transportation Systems** **(T-ITS)** on February 21, 2025.
 
+<img width="1233" height="729" alt="image" src="https://github.com/user-attachments/assets/7cea4cc8-54fc-41d8-9a1d-971c5d8638b8" />
